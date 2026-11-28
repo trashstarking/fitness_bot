@@ -14,4 +14,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # команда для запуска бота
-CMD ["python", "bot.py"]
+CMD ["python", "main.py"]
